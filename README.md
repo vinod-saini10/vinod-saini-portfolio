@@ -1,283 +1,174 @@
-# 🚀 Edurisk — Predictive Student Risk & Performance
+# Vinod Saini — Full Stack Developer & Data Science Enthusiast
 
-> Smart predictions to identify at-risk students and improve outcomes — AI-driven, production-ready.
->
-> 🔗 Live demo: https://vinodsaini.netlify.app/
+> Building production-ready, user-first web applications with polished UI and maintainable engineering.  
+> Live portfolio: https://vinodsaini.netlify.app/
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge&logo=netlify&labelColor=2b9348)](https://vinodsaini.netlify.app/)
-[![GitHub Stars](https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME?style=for-the-badge)](https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME?style=for-the-badge)](https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/network/members)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-3.9%2B-blue?style=for-the-badge&logo=python)]
-[![FastAPI](https://img.shields.io/badge/FastAPI-%F0%9F%92%BB-green?style=for-the-badge&logo=fastapi)]
-[![React](https://img.shields.io/badge/React-%2320232a-blue?style=for-the-badge&logo=react)]
-[![Docker](https://img.shields.io/badge/Docker-%230db7ed-blue?style=for-the-badge&logo=docker)]
+[![Live Portfolio](https://img.shields.io/badge/Live-Portfolio-brightgreen?style=for-the-badge&logo=netlify)](https://vinodsaini.netlify.app/) [![Website Status](https://img.shields.io/website-up-down-green-red/https/vinodsaini.netlify.app.svg?style=for-the-badge)](https://vinodsaini.netlify.app/)  
+[![React](https://img.shields.io/badge/React-%2320232a-blue?style=for-the-badge&logo=react)](https://reactjs.org/) [![Vite](https://img.shields.io/badge/Vite-%2340B6F4?style=for-the-badge&logo=vite)](https://vitejs.dev/) [![Tailwind CSS](https://img.shields.io/badge/Tailwind-%2338B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/) [![Node.js](https://img.shields.io/badge/Node.js-%23339933?style=for-the-badge&logo=node.js)](https://nodejs.org/)
 
 ---
 
 ## Table of Contents
 
-- [About](#about)
-- [Features](#features)
-- [Tech Stack](#tech-stack)
 - [Live Demo](#live-demo)
-- [Screenshots](#screenshots)
-- [Getting Started](#getting-started)
-  - [Clone repository](#clone-repository)
-  - [Backend setup](#backend-setup)
-  - [Frontend setup](#frontend-setup)
-  - [Docker (optional)](#docker-optional)
-- [Usage](#usage)
-- [API Reference](#api-reference)
-- [Folder Structure](#folder-structure)
-- [Future Improvements](#future-improvements)
-- [Author](#author)
-- [Social Links](#social-links)
+- [About Me](#about-me)
+- [Resume](#resume)
+- [Tech Stack](#tech-stack)
+- [Projects Showcase](#projects-showcase)
+- [Features](#features)
+- [Installation & Setup](#installation--setup)
+- [Deployment (Netlify)](#deployment-netlify)
+- [Contact Me](#contact-me)
+- [Social](#social)
+- [Badges & Status](#badges--status)
 - [License](#license)
-
----
-
-## About
-
-Edurisk is an AI/ML-powered application that predicts student risk and performance to help educators proactively intervene. It combines data-driven machine learning models with an intuitive web UI so institutions can identify at-risk learners early and provide targeted support.
-
-Ideal for portfolio demonstrations and placement interviews — demonstrates full-stack ML engineering, API design, containerization, and frontend UX.
-
----
-
-## Features
-
-- ✅ Predict student risk / performance using supervised learning (classification/regression)
-- ✅ Robust REST API for model inference with health checks
-- ✅ Data preprocessing & feature engineering pipeline ready for experimentation
-- ✅ Model training scripts with versioned artifacts
-- ✅ Interactive React dashboard for visualizing predictions & insights
-- ✅ Dockerized services for easy deployment
-- ✅ Example notebooks and evaluation metrics (ROC, precision/recall, confusion matrix)
-
----
-
-## Tech Stack
-
-| Layer               | Tech                                                                       |
-| ------------------- | -------------------------------------------------------------------------- |
-| Backend             | Python, FastAPI or Flask, scikit-learn / XGBoost / LightGBM, Pandas, NumPy |
-| Frontend            | React, Vite, Tailwind CSS                                                  |
-| DevOps / Deployment | Docker, Docker Compose, Netlify (frontend)                                 |
-| Data                | CSV, Pandas pipelines, Jupyter Notebooks                                   |
 
 ---
 
 ## Live Demo
 
-Access the deployed demo here:  
-🔗 https://vinodsaini.netlify.app/
-
-(Use the demo to explore the UI, upload sample data, and see inference results.)
+🔗 Visit the live portfolio: **https://vinodsaini.netlify.app/** — a recruiter-ready site showcasing projects, technical skills, and contact options.
 
 ---
 
-## Screenshots
+## About Me
 
-Below are screenshots from the app. If you add or replace images in `src/assets/screenshots/`, the README will reference them automatically.
+I’m **Vinod Saini**, a Full Stack Developer and Data Science enthusiast focused on building reliable web applications that balance usability with robust engineering. I deliver production-quality projects with clean architecture, performant front-ends, and pragmatic backend solutions.
 
-<div align="center">
-	<img src="src/assets/screenshots/1.png" alt="Screenshot 1" width="45%" style="margin:8px" />
-	<img src="src/assets/screenshots/2.png" alt="Screenshot 2" width="45%" style="margin:8px" />
-	<br />
-	<img src="src/assets/screenshots/3.png" alt="Screenshot 3" width="45%" style="margin:8px" />
-	<img src="src/assets/screenshots/4.png" alt="Screenshot 4" width="45%" style="margin:8px" />
-</div>
+Core strengths:
 
-### Captions
-
-- **Homepage / Dashboard** — High-level metrics and quick filters.
-- **Student Prediction** — Input features and individual risk score.
-- **Model Evaluation** — ROC / confusion matrix and performance metrics.
-- **Export / Reports** — CSV export and downloadable reports.
+- Frontend architecture and component-driven UI design
+- Backend APIs and serverless integration
+- Clean, testable code with a focus on developer experience
+- Effective communication during technical reviews and interviews
 
 ---
 
-## Getting Started
+## Resume
 
-### Clone repository
+Download my resume: [resume.pdf](resume.pdf)
+
+---
+
+## Tech Stack
+
+- Frontend: React, Vite, Tailwind CSS, TypeScript
+- Backend: Node.js, Express, Serverless functions (Netlify / Vercel)
+- Dev & CI: Git, GitHub Actions, Docker, Netlify
+- Tools: ESLint, Prettier, Vitest / Jest, Browser devtools
+
+---
+
+## Projects Showcase
+
+A concise selection of portfolio work — each entry links to a project page with screenshots and source.
+
+- **Interactive Dashboard** — Data visualizations and export features; performance-first front-end.
+- **Full-Stack Web App** — Authentication, CRUD flows, REST API, and responsive UI.
+- **Component Library** — Reusable Tailwind-based components and documentation.
+- **Developer Tooling** — Automation scripts and CLI utilities to streamline workflows.
+
+---
+
+## Features
+
+- 🎯 Recruiter-focused landing with clear CTAs and project highlights
+- ⚡ Fast load times via Vite and optimized assets
+- 📱 Fully responsive across devices and screen sizes
+- 🌙 Dark mode toggle with accessible contrast
+- ✨ Smooth, performant micro-interactions and transitions
+- ♿ Semantic markup and keyboard accessibility
+- 📦 One-command local setup and straightforward Netlify deployment
+
+---
+
+## Installation & Setup
+
+Run the portfolio locally for development and review.
+
+1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME.git
-cd YOUR_REPO_NAME
+git clone https://github.com/vinodsaini/vinod-saini-portfolio.git
+cd vinod-saini-portfolio
 ```
 
-### Backend setup
-
-(Backend lives in `backend/`. Examples use `venv` — adapt to your environment.)
-
-```bash
-cd backend
-python -m venv .venv
-# Windows
-.venv\Scripts\activate
-# macOS / Linux
-# source .venv/bin/activate
-
-pip install -r requirements.txt
-# If using FastAPI:
-uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
-# If using Flask:
-# export FLASK_APP=app
-# flask run --host=0.0.0.0 --port=8000
-```
-
-Setup notes:
-
-- Place trained model artifact in `backend/models/` or run `python scripts/train.py` to train a fresh model.
-- Configure env vars via `.env` (e.g., MODEL_PATH, SECRET_KEY).
-
-### Frontend setup
-
-(Frontend lives in `frontend/`.)
+2. Frontend (Vite)
 
 ```bash
 cd frontend
-# install dependencies
 npm install
-# run dev server
 npm run dev
-# build for production
+# Open http://localhost:5173
+```
+
+3. Build for production
+
+```bash
+cd frontend
 npm run build
 ```
 
-### Docker (optional)
-
-Run both services with Docker Compose:
+4. Backend / serverless (optional)
 
 ```bash
-# from project root
-docker-compose up --build
+cd backend
+# follow backend README for setup (Node.js / serverless)
 ```
 
-This will build `backend` and `frontend` images and run them; adapt ports in `docker-compose.yml`.
+Notes:
+
+- Place `resume.pdf` in `frontend/public/` or repository root to enable direct download.
+- Use a `.env` file for environment variables (analytics, API URLs).
 
 ---
 
-## Usage
+## Deployment (Netlify)
 
-- Backend server runs on `http://localhost:8000` (default).
-- Frontend dev server runs on `http://localhost:3000` or Vite default.
-- To infer risk:
-  1.  Use the frontend UI to upload student features or enter manually.
-  2.  Or call the API endpoint (example below) to get predictions.
+1. Push repository to GitHub.
+2. In Netlify: New site → Import from Git → select repository.
+3. Build command: `npm run build` (working directory: `frontend`).
+4. Publish directory: `frontend/dist`.
+5. Add environment variables and enable auto-deploys from `main`.
 
-Example: call prediction API via curl
-
-```bash
-curl -X POST "http://localhost:8000/api/predict" \
-	-H "Content-Type: application/json" \
-	-d '{
-		"student_id": "S123",
-		"features": {
-			"attendance": 0.85,
-			"avg_grade": 72.5,
-			"assignments_completed": 0.9,
-			"engagement_score": 0.6
-		}
-	}'
-```
-
-Sample response:
-
-```json
-{
-  "student_id": "S123",
-  "risk_score": 0.78,
-  "risk_label": "High",
-  "explanations": {
-    "attendance": -0.25,
-    "avg_grade": -0.15,
-    "engagement_score": -0.3
-  }
-}
-```
+Use Netlify Functions for lightweight serverless endpoints (contact form, small APIs).
 
 ---
 
-## API Reference
+## Contact Me
 
-Base URL: `http://<host>:8000/api`
+- Email: contact@vinodsaini.dev
+- GitHub: https://github.com/vinodsaini
+- LinkedIn: https://www.linkedin.com/in/vinodsaini
 
-- GET `/api/health`
-  - Returns application health and model status.
-
-- POST `/api/predict`
-  - Body: JSON with `student_id` and `features` object.
-  - Returns: JSON with `risk_score`, `risk_label`, and optional feature importances/explanations.
-
-- POST `/api/batch_predict`
-  - Accepts CSV or JSON list for bulk inference (returns CSV/JSON).
-
-- POST `/api/train` (protected / optional)
-  - Trigger model training pipeline (useful for demos; secure in production).
-
-(Adjust paths and payloads to your actual implementation in `backend/`.)
+I am open to placement opportunities, interviews, and contract work. Please reach out via email or LinkedIn with a short note and availability.
 
 ---
 
-## Folder Structure
+## Badges & Status
+
+Live portfolio
 
 ```
-.
-├─ backend/                 # Python API, models, training scripts
-│  ├─ app/
-│  │  ├─ main.py            # FastAPI / Flask entrypoint
-│  │  ├─ routes.py
-│  │  └─ models.py
-│  ├─ scripts/
-│  │  └─ train.py
-│  ├─ notebooks/
-│  └─ requirements.txt
-├─ frontend/                # React app (Vite)
-│  ├─ src/
-│  ├─ public/
-│  └─ package.json
-├─ src/assets/screenshots/  # App screenshots (1.png .. 4.png)
-├─ docker-compose.yml
-├─ Dockerfile.backend
-├─ Dockerfile.frontend
-└─ README.md
+[![Live Portfolio](https://img.shields.io/badge/Live-Portfolio-brightgreen?style=for-the-badge&logo=netlify)](https://vinodsaini.netlify.app/)
 ```
 
----
+CI / Workflow (example)
 
-## Future Improvements
+```
+[![CI](https://img.shields.io/github/actions/workflow/status/vinodsaini/vinod-saini-portfolio/ci.yml?branch=main&style=for-the-badge)]()
+```
 
-- Integrate explainable AI (SHAP/LIME) per-prediction to increase transparency.
-- Add RBAC and authentication for instructor/admin roles.
-- Model registry & CI for automatic retraining and model governance.
-- Real-time streaming features (engagement events) and online learning.
-- More robust dataset with non-academic features (socio-economic, counseling interactions).
-- Add end-to-end tests, monitoring, and telemetry for production readiness.
+Tech stack compact
 
----
-
-## Author
-
-**Vinod Saini**  
-Passionate ML engineer & full-stack developer — building practical AI solutions for education.
-
----
-
-## Social Links
-
-- GitHub: https://github.com/YOUR_GITHUB_USERNAME
-- LinkedIn: https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE
-
-Replace placeholders above with your real profile links.
+```
+[![React](https://img.shields.io/badge/React-%2320232a-blue?style=for-the-badge&logo=react)]
+[![Vite](https://img.shields.io/badge/Vite-%2340B6F4?style=for-the-badge&logo=vite)]
+[![Tailwind](https://img.shields.io/badge/Tailwind-%2338B2AC?style=for-the-badge&logo=tailwind-css)]
+```
 
 ---
 
 ## License
 
-This project is released under the MIT License. See [LICENSE](LICENSE) for details.
-
----
-
-If you'd like, I can replace the badge placeholders with your real GitHub repo details and commit the change.
+This repository contains portfolio source files and demonstrative code. If publishing reusable components, consider applying the MIT License.
