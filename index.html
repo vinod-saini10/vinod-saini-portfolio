@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vinod Saini — Data Science Portfolio</title>
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <!-- Dark Mode Logic Script -->
+    <script>
+      (function () {
+        const theme = localStorage.getItem("theme");
+        if (
+          theme === "dark" ||
+          (!theme && window.matchMedia("(prefers-color-scheme: dark)").matches)
+        ) {
+          document.documentElement.classList.add("dark");
+        } else {
+          document.documentElement.classList.remove("dark");
+        }
+      })();
+    </script>
+    <meta
+      name="description"
+      content="Portfolio of Vinod Kumar Saini — MCA Data Science student specializing in Machine Learning, Data Analysis, and AI projects."
+    />
+    <meta name="author" content="Vinod Kumar Saini" />
+    <meta
+      name="keywords"
+      content="Data Science, Machine Learning, Python, Portfolio, Vinod Saini"
+    />
+    <!-- Remixicon CDN as fallback for icon rendering -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+    />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
