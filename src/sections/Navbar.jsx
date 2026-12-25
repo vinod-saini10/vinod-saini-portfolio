@@ -38,7 +38,7 @@ const Navbar = () => {
   };
 
   return (
-    <nav className="fixed top-0 left-0 w-full bg-white/90 dark:bg-slate-900/90 backdrop-blur-sm z-50 shadow-md transition-colors duration-500">
+    <nav className="fixed top-0 left-0 w-full bg-[#050b18]/95 backdrop-blur-sm z-50 shadow-md transition-colors duration-500">
       <div className="container mx-auto px-6 py-4 flex justify-between items-center">
         {/* Logo */}
         <Link
@@ -58,7 +58,7 @@ const Navbar = () => {
                 `nav-item font-medium transition-all duration-300 relative group pb-1 ${
                   isActive
                     ? "text-primary dark:text-blue-400"
-                    : "text-gray-800 dark:text-gray-300 hover:text-primary dark:hover:text-blue-400"
+                    : "text-slate-200 hover:text-white"
                 }`
               }
             >
@@ -76,7 +76,7 @@ const Navbar = () => {
           {/* Theme Toggle */}
           <button
             onClick={toggleTheme}
-            className="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 dark:bg-slate-800 text-gray-800 dark:text-yellow-400 hover:scale-110 transition-all shadow-sm"
+            className="w-10 h-10 flex items-center justify-center rounded-full bg-slate-800 text-yellow-400 hover:scale-110 transition-all shadow-sm"
             aria-label="Toggle theme"
           >
             <i
@@ -105,14 +105,14 @@ const Navbar = () => {
           aria-label="Toggle menu"
         >
           <i
-            className={`${mobileOpen ? "ri-close-line" : "ri-menu-line"} ri-lg text-2xl text-gray-800 dark:text-gray-200`}
+            className={`${mobileOpen ? "ri-close-line" : "ri-menu-line"} ri-lg text-2xl text-white`}
           ></i>
         </button>
       </div>
 
       {/* Mobile Menu */}
       {mobileOpen && (
-        <div className="md:hidden flex flex-col items-start space-y-4 px-6 pb-4 bg-white dark:bg-slate-900 shadow-md transition-colors border-t dark:border-slate-800">
+        <div className="md:hidden flex flex-col items-start space-y-4 px-6 pb-4 bg-[#050b18] shadow-md transition-colors border-t border-slate-800">
           {navLinks.map((link) => (
             <NavLink
               key={link}
@@ -122,7 +122,7 @@ const Navbar = () => {
                 `nav-item font-medium w-full text-left transition-all duration-300 py-2 ${
                   isActive
                     ? "text-primary dark:text-blue-400 font-bold border-l-4 border-primary dark:border-blue-400 pl-3"
-                    : "text-gray-800 dark:text-gray-300 hover:text-primary dark:hover:text-blue-400 pl-3"
+                    : "text-slate-200 hover:text-white pl-3"
                 }`
               }
             >
@@ -132,12 +132,12 @@ const Navbar = () => {
 
           {/* Mobile Theme Toggle */}
           <div className="flex items-center justify-between w-full py-2">
-            <span className="text-gray-800 dark:text-gray-200 font-medium">
+            <span className="text-white font-medium">
               Appearance
             </span>
             <button
               onClick={toggleTheme}
-              className="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 dark:bg-slate-800 text-gray-800 dark:text-yellow-400"
+              className="w-10 h-10 flex items-center justify-center rounded-full bg-slate-800 text-yellow-400"
             >
               <i className={isDark ? "ri-sun-line" : "ri-moon-line"}></i>
             </button>
