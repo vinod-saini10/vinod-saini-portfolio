@@ -18,6 +18,7 @@ const Contact = () => {
     message: "",
   });
   const [status, setStatus] = useState("idle"); // idle | sending | success | error
+  const [errorText, setErrorText] = useState("");
 
   const handleChange = (e) => {
     setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
@@ -28,20 +29,29 @@ const Contact = () => {
     setStatus("sending");
 
     emailjs
-      .sendForm(
+      .send(
         EMAILJS_CONFIG.serviceId,
         EMAILJS_CONFIG.templateId,
-        formRef.current,
-        EMAILJS_CONFIG.publicKey
+        {
+          from_name: formData.from_name,
+          from_email: formData.from_email,
+          reply_to: formData.from_email,
+          subject: formData.subject,
+          message: formData.message,
+          to_name: "Vinod Saini",
+        },
+        { publicKey: EMAILJS_CONFIG.publicKey }
       )
       .then(() => {
         setStatus("success");
+        setErrorText("");
         setFormData({ from_name: "", from_email: "", subject: "", message: "" });
         setTimeout(() => setStatus("idle"), 4000);
       })
-      .catch(() => {
+      .catch((error) => {
+        console.error("EmailJS error:", error);
         setStatus("error");
-        setTimeout(() => setStatus("idle"), 4000);
+        setErrorText(error?.text || error?.message || "Unknown error");
       });
   };
 
@@ -201,7 +211,7 @@ const Contact = () => {
                 )}
                 {status === "error" && (
                   <p className="text-red-500 dark:text-red-400 text-sm font-medium text-center bg-red-50 dark:bg-red-500/10 py-2 rounded-lg">
-                    ❌ Failed to send. Please try again or email me directly.
+                    ❌ Failed to send{errorText ? `: ${errorText}` : ""}. Please try again or email me directly.
                   </p>
                 )}
               </form>
