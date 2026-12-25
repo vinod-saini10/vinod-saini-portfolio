@@ -6,13 +6,14 @@ import { projects } from "../utils/constants";
 
 const filters = ["All", "Data Analysis", "Data Science", "ML Engineering", "AI / ML"];
 const featuredIds = ["edurisk", "imdb-bert", "cifar10"];
+const projectOrder = ["edurisk", "imdb-bert", "cifar10", "vizwiz-captioning", "facemask-ai-studio", "house-price", "forest-fire", "kidney-tumor"];
 
 const Projects = ({ featuredOnly = false }) => {
   const [selectedProject, setSelectedProject] = useState(null);
   const [filter, setFilter] = useState("All");
   const visible = featuredOnly
     ? featuredIds.map((id) => projects.find((p) => p.id === id)).filter(Boolean)
-    : filter === "All" ? projects : projects.filter((p) => p.category === filter);
+    : [...projects].sort((a, b) => projectOrder.indexOf(a.id) - projectOrder.indexOf(b.id)).filter((p) => filter === "All" || p.category === filter);
 
   return (
     <section id="projects" className={`py-14 ${featuredOnly ? "bg-white" : "bg-slate-50 dark:bg-slate-900"}`}>

@@ -242,7 +242,7 @@ export const projects = [
     category: "AI / ML",
     title: "FaceMask AI Studio — MobileNetV2 vs YOLO",
     description: "Streamlit app comparing MobileNetV2 classification and YOLO detection for with-mask, without-mask and incorrect-mask classes.",
-    image: "https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?w=600&h=400&fit=crop",
+    image: "https://images.unsplash.com/photo-1586942593568-29361efcd571?w=600&h=400&fit=crop",
     icon: "ri-shield-check-line",
     tags: ["MobileNetV2", "YOLO", "OpenCV", "Streamlit"],
     metrics: { classes: "3", pipelines: "2" },
@@ -321,7 +321,7 @@ export const experience = [
     id: "internship-inlighn",
     role: "Data Science Intern",
     company: "Inlighn Tech",
-    duration: "June 2024 – Present",
+    duration: "June 2025 – July 2025",
     description: "Contributing to the end-to-end machine learning lifecycle.",
     tasks: [
       "Performing Exploratory Data Analysis (EDA) on diverse datasets to identify patterns.",
