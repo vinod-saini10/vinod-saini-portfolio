@@ -30,7 +30,7 @@ const Navbar = () => {
 
   const handleDownload = () => {
     const link = document.createElement("a");
-    link.href = "/vinod_resume.pdf";
+    link.href = `${import.meta.env.BASE_URL}vinod_resume.pdf`;
     link.download = "Vinod_Saini_Resume.pdf";
     document.body.appendChild(link);
     link.click();

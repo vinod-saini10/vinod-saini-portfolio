@@ -16,7 +16,7 @@ const Hero = () => (
           built end to end with Python, SQL and modern web tools.
         </p>
         <div className="flex flex-wrap gap-4 mt-8">
-          <a href="/vinod_resume.pdf" download="Vinod_Saini_Resume.pdf" className="bg-blue-600 hover:bg-blue-500 px-6 py-3 rounded-lg font-semibold">
+          <a href={`${import.meta.env.BASE_URL}vinod_resume.pdf`} download="Vinod_Saini_Resume.pdf" className="bg-blue-600 hover:bg-blue-500 px-6 py-3 rounded-lg font-semibold">
             Download Resume
           </a>
           <Link to="/projects" className="border border-slate-500 hover:border-white px-6 py-3 rounded-lg font-semibold">
