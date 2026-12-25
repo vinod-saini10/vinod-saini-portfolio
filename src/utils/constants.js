@@ -86,6 +86,7 @@ import eduriskImg from "../assets/edurisk.png";
 export const projects = [
   {
     id: "house-price",
+    category: "Data Science",
     title: "House Price Prediction",
     description:
       "Built a machine learning model to predict future price based on historical data.",
@@ -111,6 +112,7 @@ export const projects = [
   },
   {
     id: "forest-fire",
+    category: "AI / ML",
     title: "Forest Fire Prediction",
     description:
       "Deployed a forest-fire risk classifier trained on historical fire records, improving operational decision support.",
@@ -135,6 +137,7 @@ export const projects = [
   },
   {
     id: "kidney-tumor",
+    category: "AI / ML",
     title: "Kidney Tumor Classification",
     description:
       "Developed a collaborative filtering–based tumor classification system to enhance diagnostic accuracy.",
@@ -159,6 +162,7 @@ export const projects = [
   },
   {
     id: "edurisk",
+    category: "ML Engineering",
     title: "EduRisk — Academic Risk Prediction",
     description:
       "An ML-powered system to predict student academic risk early, enabling timely interventions and improving retention rates.",
@@ -184,6 +188,7 @@ export const projects = [
   },
   {
     id: "stock-analysis",
+    category: "Data Analysis",
     title: "Stock Analysis — Tesla vs GameStop",
     description:
       "Interactive data dashboard comparing Tesla and GameStop stock performance, revenue trends, and volatility using real financial data.",
@@ -365,14 +370,6 @@ export const socialLinks = [
     color: "text-[#25D366]",
     glow: "shadow-[#25D366]/20",
     label: "WhatsApp",
-  },
-  {
-    id: "twitter",
-    icon: "FaXTwitter",
-    href: "https://x.com/",
-    color: "text-black dark:text-white",
-    glow: "shadow-gray-400/20",
-    label: "Twitter (X)",
   },
 ];
 

@@ -29,6 +29,7 @@ function App() {
           <Route path="/education" element={<Education />} />
           <Route path="/certificates" element={<Certificates />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="*" element={<div className="pt-32 pb-20 text-center dark:text-white"><h1 className="text-4xl font-bold">Page not found</h1></div>} />
         </Routes>
         <BackToTop />
       </Layout>

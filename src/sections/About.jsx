@@ -24,7 +24,7 @@ const About = ({ short = false }) => {
             About Me
           </h2>
           <p className="text-gray-600 dark:text-slate-400 max-w-2xl mx-auto">
-            Get to know the person behind the code and data
+            Data analysis • Machine learning • AI applications • Pipelines & APIs
           </p>
         </div>
 
@@ -40,12 +40,10 @@ const About = ({ short = false }) => {
                 Hello, I'm Vinod Kumar Saini
               </h3>
               <p className="text-gray-600 dark:text-slate-300 mb-6 leading-relaxed">
-                Second-year MCA student at Pimpri Chinchwad University, focused on building a career in Data Science..
+                MCA (Data Science) student at Pimpri Chinchwad University.
               </p>
               <p className="text-gray-600 dark:text-slate-300 mb-6 leading-relaxed">
-                Experienced in data preprocessing, EDA, and predictive modeling using Python and SQL.
-                Skilled in building data-driven solutions with Pandas, NumPy, and Scikit-learn, and creating dashboards in Power BI.
-                Focused on ensemble models (Random Forest, XGBoost) with structured workflows using Git and GitHub.
+                I work across the data lifecycle: cleaning and analysing data, building ML/AI models, and turning them into usable APIs and applications.
 
               </p>
 

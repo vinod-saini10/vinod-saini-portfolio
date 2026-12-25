@@ -28,37 +28,13 @@ const Navbar = () => {
 
   const toggleTheme = () => setIsDark(!isDark);
 
-  const [downloading, setDownloading] = useState(false);
-  const [countdown, setCountdown] = useState(3);
-
-  const handleDownload = (e) => {
-    e.preventDefault();
-    if (downloading) return;
-
-    setDownloading(true);
-    let count = 3;
-    setCountdown(count);
-
-    const timer = setInterval(() => {
-      count -= 1;
-      setCountdown(count);
-      if (count === 0) {
-        clearInterval(timer);
-        // Trigger download
-        const link = document.createElement("a");
-        link.href = "/vinod_resume.pdf";
-        link.download = "Vinod_Saini_Resume.pdf";
-        document.body.appendChild(link);
-        link.click();
-        document.body.removeChild(link);
-
-        // Reset state after a small delay
-        setTimeout(() => {
-          setDownloading(false);
-          setCountdown(3);
-        }, 1000);
-      }
-    }, 1000);
+  const handleDownload = () => {
+    const link = document.createElement("a");
+    link.href = "/vinod_resume.pdf";
+    link.download = "Vinod_Saini_Resume.pdf";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
   };
 
   return (
@@ -111,19 +87,12 @@ const Navbar = () => {
           {/* Resume Button with 3s delay */}
           <button
             onClick={handleDownload}
-            disabled={downloading}
-            className={`px-6 py-2 rounded-button font-medium shadow-lg transition-all whitespace-nowrap button-3d group relative overflow-hidden ${
-              downloading
-                ? "bg-gray-400 cursor-wait"
-                : "bg-primary text-white hover:shadow-xl"
-            }`}
+            className="px-6 py-2 rounded-button font-medium shadow-lg transition-all whitespace-nowrap button-3d group relative overflow-hidden bg-primary text-white hover:shadow-xl"
           >
             <span className="relative z-10">
-              {downloading
-                ? `Downloading in ${countdown}s...`
-                : "Download Resume"}
+              Download Resume
             </span>
-            {!downloading && (
+            {(
               <div className="absolute inset-0 bg-gradient-to-r from-primary via-secondary to-primary -z-0 opacity-0 group-hover:opacity-100 transition-opacity"></div>
             )}
           </button>
@@ -176,15 +145,10 @@ const Navbar = () => {
 
           <button
             onClick={handleDownload}
-            disabled={downloading}
-            className={`px-6 py-2 rounded-button font-medium shadow-lg transition-all whitespace-nowrap button-3d w-full text-center relative overflow-hidden ${
-              downloading ? "bg-gray-400" : "bg-primary text-white"
-            }`}
+            className="px-6 py-2 rounded-button font-medium shadow-lg transition-all whitespace-nowrap button-3d w-full text-center relative overflow-hidden bg-primary text-white"
           >
             <span className="relative z-10">
-              {downloading
-                ? `Downloading in ${countdown}s...`
-                : "Download Resume"}
+              Download Resume
             </span>
           </button>
         </div>
