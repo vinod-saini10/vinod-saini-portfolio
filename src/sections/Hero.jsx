@@ -2,7 +2,7 @@ import profileImg from "../assets/portimg.jpg";
 
 const Hero = () => (
   <section className="bg-[#050b18] text-white overflow-hidden">
-    <div className="container mx-auto px-6 pt-28 grid md:grid-cols-[1.1fr_.9fr] gap-8 items-end min-h-[560px]">
+    <div className="max-w-6xl mx-auto px-6 pt-24 grid md:grid-cols-[1.15fr_.85fr] gap-6 items-end min-h-[500px]">
       <div className="pb-14 pt-8">
         <p className="text-blue-400 font-semibold mb-2">Hi, I&apos;m</p>
         <h1 className="text-5xl md:text-7xl font-bold leading-none">Vinod Saini</h1>
@@ -25,8 +25,8 @@ const Hero = () => (
         </div>
       </div>
       <div className="relative flex justify-center md:justify-end self-end">
-        <div className="absolute inset-x-8 bottom-0 h-80 bg-blue-600/25 blur-3xl rounded-full" />
-        <img src={profileImg} alt="Vinod Saini" className="relative w-80 h-[430px] md:w-[430px] md:h-[520px] object-cover object-top [mask-image:linear-gradient(to_bottom,black_82%,transparent)]" />
+        <div className="absolute right-2 top-16 w-64 h-64 opacity-50 [background-image:radial-gradient(circle,#2563eb_1.5px,transparent_1.5px)] [background-size:18px_18px]" />
+        <img src={profileImg} alt="Vinod Saini" className="relative w-72 h-[390px] md:w-[340px] md:h-[430px] object-cover object-top [mask-image:linear-gradient(to_bottom,black_88%,transparent),linear-gradient(to_right,transparent,black_12%,black_88%,transparent)] [mask-composite:intersect]" />
       </div>
     </div>
   </section>
