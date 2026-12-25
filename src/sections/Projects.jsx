@@ -5,7 +5,7 @@ import ProjectModal from "../components/ProjectModal";
 import { projects } from "../utils/constants";
 
 const filters = ["All", "Data Analysis", "Data Science", "ML Engineering", "AI / ML"];
-const featuredIds = ["edurisk", "stock-analysis", "house-price"];
+const featuredIds = ["edurisk", "imdb-bert", "cifar10"];
 
 const Projects = ({ featuredOnly = false }) => {
   const [selectedProject, setSelectedProject] = useState(null);
