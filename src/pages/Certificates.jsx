@@ -28,7 +28,8 @@ const Certificates = () => {
               </div>
               <div className="p-6">
                 <h3 className="text-xl font-bold text-gray-800 dark:text-white mb-2">{cert.title}</h3>
-                <div className="flex justify-between items-center">
+                {cert.url && <a href={cert.url} target="_blank" rel="noreferrer" className="text-blue-600 font-semibold text-sm">View Certificate →</a>}
+                <div className="flex justify-between items-center mt-3">
                   <span className="text-gray-600 dark:text-slate-400 font-medium">{cert.issuer}</span>
                   <span className="text-sm bg-blue-100 dark:bg-blue-900/40 text-primary dark:text-blue-400 px-3 py-1 rounded-full">{cert.date}</span>
                 </div>

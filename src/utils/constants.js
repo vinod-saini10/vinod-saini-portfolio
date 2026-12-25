@@ -295,6 +295,29 @@ export const aiTools = [
 // ===========================
 export const experience = [
   {
+    id: "internship-sure-trust",
+    role: "Artificial Intelligence & Machine Learning Intern",
+    company: "SURE Trust – AICTE",
+    duration: "October 2026 – Present",
+    description: "Six-month internship working on industry-relevant AI and machine learning projects.",
+    tasks: [
+      "Working on industry-relevant AI/ML projects under an assigned mentor.",
+      "Completing assigned tasks within deadlines and attending weekly team meetings.",
+      "Preparing the final project report and making the project deployable.",
+    ],
+  },
+  {
+    id: "internship-darshan-production",
+    role: "Frontend Developer Intern",
+    company: "Darshan Production | On-Site",
+    duration: "March 2026 – May 2026",
+    description: "Developed web applications using React and JavaScript.",
+    tasks: [
+      "Collaborated with backend teams to integrate APIs and support reliable data flow across application components.",
+      "Worked with dynamic data handling and API-driven application workflows.",
+    ],
+  },
+  {
     id: "internship-inlighn",
     role: "Data Science Intern",
     company: "Inlighn Tech",
@@ -336,6 +359,14 @@ export const education = [
 // Certificates Data
 // ===========================
 export const certificates = [
+  {
+    id: "udemy-complete-ds-ml-dl-nlp",
+    title: "Complete Data Science, Machine Learning, DL, NLP Bootcamp",
+    issuer: "Udemy · Krish Naik, KRISHAI Technologies Private Limited",
+    date: "25 Aug 2025 · 99 hours",
+    image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=400&h=300&fit=crop",
+    url: "https://ude.my/UC-6b3f3454-7921-40a3-be6c-650b676ddeae",
+  },
   {
     id: "cert1",
     title: "Data Science Professional Certificate",
