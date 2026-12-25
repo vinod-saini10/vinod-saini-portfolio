@@ -9,11 +9,8 @@
     <!-- Dark Mode Logic Script -->
     <script>
       (function () {
-        const theme = localStorage.getItem("theme");
-        if (
-          theme === "dark" ||
-          (!theme && window.matchMedia("(prefers-color-scheme: dark)").matches)
-        ) {
+        const theme = localStorage.getItem("theme-v2");
+        if (theme === "dark") {
           document.documentElement.classList.add("dark");
         } else {
           document.documentElement.classList.remove("dark");
